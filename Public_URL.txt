@@ -1,0 +1,2 @@
+The streamlit cloud deployment at:
+https://bullwhipeffectinsupplychain-g2bluf79f2yk3stczbmgwu.streamlit.app/
