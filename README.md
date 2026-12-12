@@ -4,12 +4,6 @@ An interactive **Streamlit-based supply-chain analytics and simulation applicati
 
 The application allows users to edit weekly demand and order data, compare demand and order variability across supply-chain stages, and examine Bullwhip Ratios through eight visualizations. It is designed for experiential learning, quantitative exploration, and managerial understanding of supply-chain coordination and demand amplification.
 
-<p align="center">
-  <a href="https://github.com/JaydipSen/Bullwhip_Effect_in_Supply_Chain">
-    <strong>View the GitHub Repository</strong>
-  </a>
-</p>
-
 ---
 
 ## 1. The managerial problem: Why does demand variability increase upstream?
